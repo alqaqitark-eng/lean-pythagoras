@@ -1,0 +1,12 @@
+Command: lake build   (Lean 4.36.0, Mathlib v4.36.0 fc4f59e5, Linux x86_64)
+
+⚠ [18250/18256] Built Pythagoras.Basic (16s)
+warning: Pythagoras/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18256] Ran Pythagoras.Basic:irArts
+warning: Pythagoras/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18252/18256] Built Pythagoras.Axioms (14s)
+info: Pythagoras/Axioms.lean:6:0: 'Pythagoras.pythagoras_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pythagoras/Axioms.lean:7:0: 'Pythagoras.pythagoras_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pythagoras/Axioms.lean:8:0: 'Pythagoras.pythagoras_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18254/18256] Built Pythagoras (11s)
+Build completed successfully (18256 jobs).
